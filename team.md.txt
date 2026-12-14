@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: team.md
+permalink: /team/index.md
+---

@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: product-designer.md
+permalink: /careers/product-designer/index.md
+---

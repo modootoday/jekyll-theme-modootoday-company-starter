@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: technical-writer.md
+permalink: /careers/technical-writer/index.md
+---
