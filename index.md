@@ -1,14 +1,14 @@
 ---
 title: Example Works
 description: Example Works is a small studio that designs and builds websites and internal tools for schools, city services and shops.
-layout: wide
+layout: home
+hero:
+  title: We build the websites people use every day
+  text: Example Works is a studio of six. We design, build and look after websites and internal tools for schools, city services and shops.
+  actions:
+    - {label: Meet the team, url: /team/}
+    - {label: See open positions, url: /careers/}
 ---
-# We build the websites people use every day
-
-Example Works is a studio of six. We design, build and look after websites and internal tools for schools, city services and shops.
-
-[Meet the team](team/) [See open positions](careers/)
-
 | What we do | For whom | How long |
 |---|---|---|
 | Websites | schools, city services | six to ten weeks |
