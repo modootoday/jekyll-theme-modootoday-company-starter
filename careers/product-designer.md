@@ -6,6 +6,7 @@ date: 2026-11-15
 deadline: 2027-02-28
 employment: full-time
 location: Seoul
+address: {locality: Seoul, country: KR}
 salary: {min: 45000, max: 65000, currency: USD, unit: year}
 apply: mailto:jobs@example.com
 ---
