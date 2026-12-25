@@ -1,7 +1,7 @@
 title: Example Works
 description: A neutral example company site for jekyll-theme-modootoday, with services, a team page and open positions.
 lang: en
-remote_theme: modootoday/jekyll-theme-modootoday@v2.4.0
+remote_theme: modootoday/jekyll-theme-modootoday@v2.5.0
 plugins: [jekyll-remote-theme, jekyll-sitemap]
 markdown: kramdown
 sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
