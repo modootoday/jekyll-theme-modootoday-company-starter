@@ -36,10 +36,9 @@ Example Works pairs designers and engineers to ship fast, accessible websites an
 
 The default social share card is a 1200×630 WebP graphic located at `/assets/images/og.webp`. Please keep the aspect ratio intact and avoid recoloring or cropping the wordmark.
 
-<figure>
-  <img src="/assets/images/og.webp" alt="Example Works social share card displaying the studio name and summary on a clean white background with a terracotta accent bar" width="1200" height="630" loading="lazy" decoding="async">
-  <figcaption>Default Example Works social preview artwork (1200×630 WebP).</figcaption>
-</figure>
+![Example Works social share card displaying the studio name and summary on a clean white background with a terracotta accent bar](../assets/images/og.webp)
+
+*Default Example Works social preview artwork (1200×630 WebP).*
 
 ## Media inquiries
 
