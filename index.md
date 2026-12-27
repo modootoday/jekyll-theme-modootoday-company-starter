@@ -11,12 +11,18 @@ hero:
 ---
 | What we do | For whom | How long |
 |---|---|---|
-| Websites | schools, city services | six to ten weeks |
-| Internal tools | shops, small offices | four to eight weeks |
-| Care plans | every client | a year at a time |
+| Public websites | Schools, libraries, city services | Six to ten weeks |
+| Internal tools | Independent shops, small offices | Four to eight weeks |
+| Care plans | Every shipped project | Renewed yearly |
+
+## How we work
+
+Every engagement pairs one designer and one engineer from discovery through launch. We ship fast, accessible static pages and focused internal tools with plain documentation that staff can update without calling an agency.
 
 ## Work with us
 
-- [Team](team/): the people you will work with.
-- [Careers](careers/): open positions, in Seoul or remote.
-- [Contact](contact/): write to us about a project.
+- [About](/about/): how the studio works, delivery cadence and accessibility commitments.
+- [Team](/team/): the six people you will work with directly.
+- [Careers](/careers/): open positions in Seoul or remote.
+- [Press](/press/): company factsheet, approved descriptions and brand assets.
+- [Contact](/contact/): write to us about a project, care plan or open role.
