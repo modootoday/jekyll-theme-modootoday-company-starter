@@ -7,4 +7,6 @@ contacts:
   - {label: Jobs, value: jobs@example.com, url: "mailto:jobs@example.com"}
 form: {action: "https://forms.example.com/contact"}
 ---
-Tell us what you want to build and by when. This demo form goes nowhere.
+Tell us what you want to build, who uses it and when you hope to launch. We reply within two working days during Korea Standard Time (UTC+9) business hours and start new projects at the beginning of each month.
+
+This demonstration form does not transmit or store messages. For press facts and assets, see [Press](/press/). For open positions, visit [Careers](/careers/).

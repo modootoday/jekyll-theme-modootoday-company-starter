@@ -8,6 +8,7 @@ sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); 
 kramdown: {input: GFM, syntax_highlighter: rouge}
 permalink: pretty
 exclude: [Gemfile, Gemfile.lock, README.md]
+include: [.well-known]
 modootoday:
   # The look on top of the theme: editorial, product, stage, studio or terminal. Remove the line for the base look.
   preset: studio
@@ -15,5 +16,14 @@ modootoday:
   favicon: brand
   # The share image link previews show when a page sets none (1200x630).
   og_image: {path: /assets/images/og.webp, alt: "Example Works, a company site with services, a team page and open positions", width: 1200, height: 630}
+  # Theme scripts load as files, with no inline script, so the site works under a strict Content-Security-Policy.
+  csp: strict
+  schema: {strict: true}
+  search: {palette: true}
+  pwa: {enabled: true, short_name: "Example Co"}
+  print: true
+  doc_reading_time: true
+  link_preview: true
+  page_actions: {open_in: [claude, chatgpt]}
 defaults:
   - {scope: {path: ""}, values: {layout: doc, pagination: false}}

@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: press.md
+permalink: /press/index.md
+---

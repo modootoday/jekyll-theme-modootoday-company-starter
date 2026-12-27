@@ -1,4 +1,6 @@
 - {title: Home, url: /}
+- {title: About, url: /about/}
 - {title: Team, url: /team/}
 - {title: Careers, url: /careers/}
+- {title: Press, url: /press/}
 - {title: Contact, url: /contact/}
