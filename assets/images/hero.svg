@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="company-hero" shape-rendering="geometricPrecision">
+  <title id="company-hero">Example Works three-step studio process from discovery to build and long-term care</title>
+  <defs>
+    <marker id="co-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1.5L8.5 5L1 8.5" fill="none" stroke="#334155" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="538" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="40" y="36" width="196" height="28" rx="14" fill="#e2e8f0"/>
+  <text x="138" y="55" text-anchor="middle" fill="#1e293b" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.06em">EXAMPLE WORKS · STUDIO</text>
+  <text x="920" y="55" text-anchor="end" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="13">Six designers &amp; engineers shipping daily tools</text>
+
+  <rect x="40" y="96" width="268" height="224" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="64" y="122" width="44" height="44" rx="10" fill="#dbeafe"/>
+  <text x="86" y="150" text-anchor="middle" fill="#1d4ed8" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="700">01</text>
+  <text x="64" y="200" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Discover</text>
+  <text x="64" y="228" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">Research with staff, students,</text>
+  <text x="64" y="248" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">and city residents to shape</text>
+  <text x="64" y="268" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">clear, accessible workflows.</text>
+  <rect x="64" y="286" width="110" height="10" rx="5" fill="#93c5fd"/>
+
+  <line x1="312" y1="208" x2="340" y2="208" stroke="#334155" stroke-width="2" marker-end="url(#co-arr)"/>
+
+  <rect x="346" y="96" width="268" height="224" rx="14" fill="#ffffff" stroke="#93c5fd" stroke-width="1.8"/>
+  <rect x="370" y="122" width="44" height="44" rx="10" fill="#2563eb"/>
+  <text x="392" y="150" text-anchor="middle" fill="#ffffff" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="700">02</text>
+  <text x="370" y="200" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Build</text>
+  <text x="370" y="228" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">Fast semantic HTML, strict</text>
+  <text x="370" y="248" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">security policies, and clean</text>
+  <text x="370" y="268" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">mobile layouts from day one.</text>
+  <rect x="370" y="286" width="160" height="10" rx="5" fill="#2563eb"/>
+
+  <line x1="618" y1="208" x2="646" y2="208" stroke="#334155" stroke-width="2" marker-end="url(#co-arr)"/>
+
+  <rect x="652" y="96" width="268" height="224" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="676" y="122" width="44" height="44" rx="10" fill="#dcfce7"/>
+  <text x="698" y="150" text-anchor="middle" fill="#166534" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="700">03</text>
+  <text x="676" y="200" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Look after</text>
+  <text x="676" y="228" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">Playbooks, accessibility checks,</text>
+  <text x="676" y="248" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">and calm ongoing support</text>
+  <text x="676" y="268" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">so internal teams stay confident.</text>
+  <rect x="676" y="286" width="196" height="10" rx="5" fill="#16a34a"/>
+
+  <rect x="40" y="352" width="880" height="148" rx="14" fill="#0f172a"/>
+  <text x="72" y="394" fill="#94a3b8" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.08em">WHO WE SERVE</text>
+  <rect x="72" y="416" width="184" height="54" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="164" y="448" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Schools &amp; libraries</text>
+  <rect x="274" y="416" width="184" height="54" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="366" y="448" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">City services</text>
+  <rect x="476" y="416" width="184" height="54" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="568" y="448" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Local shops</text>
+  <rect x="678" y="416" width="210" height="54" rx="10" fill="#2563eb"/>
+  <text x="783" y="448" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">6-person studio team</text>
+</svg>
