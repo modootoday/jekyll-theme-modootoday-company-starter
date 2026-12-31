@@ -8,6 +8,11 @@ hero:
   actions:
     - {label: Meet the team, url: /team/}
     - {label: See open positions, url: /careers/}
+  image:
+    path: /assets/images/hero.svg
+    alt: "Example Works three-step studio process from discovery to build and long-term care"
+    width: 960
+    height: 540
 ---
 | What we do | For whom | How long |
 |---|---|---|
